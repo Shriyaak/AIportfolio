@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="YOUR_PROJECT_SCREENSHOT_URL" width="850"/>
+  <img src="https://github.com/Shriyaak/AIportfolio/blob/215d763025bc3d2c0372b0e2157a20ece2730519/CORAimage.png" width="850"/>
 </p>
 
 An end-to-end AI-powered portfolio concierge built using Retrieval-Augmented Generation (RAG), Voyage AI, Supabase pgvector and Anthropic Claude Haiku 4.5.
