@@ -313,6 +313,18 @@ export default function TalkButton() {
           </div>
         )}
 
+        {/* ── UPDATE NOTICE ── */}
+        <p role="status" style={{
+          margin: '0 0 10px', maxWidth: 'min(420px, 92vw)', textAlign: 'center',
+          fontFamily: 'Rajdhani, sans-serif', fontSize: '14px', fontWeight: 700,
+          lineHeight: 1.4, color: '#b00020',
+        }}>
+          CORA is being upgraded, so some answers may be out of date. For current details, please{' '}
+          <a href="mailto:shriyakumbhoje73@gmail.com" style={{ color: 'inherit', textDecoration: 'underline' }}>
+            email me
+          </a>.
+        </p>
+
         {/* ── PILL ── */}
         {!activated && (
           <div
